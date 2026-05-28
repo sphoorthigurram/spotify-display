@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spotify Display - LED Preview</title>
+    <link rel="stylesheet" href="/styles/app.css">
+  </head>
+  <body class="display-page led-page">
+    <main class="led-shell">
+      <section class="led-preview">
+        <canvas id="matrix" width="64" height="64"></canvas>
+      </section>
+      <aside class="led-info">
+        <p id="state" class="state">Waiting for Spotify</p>
+        <h1 id="track">No track playing</h1>
+        <p id="artist"></p>
+        <a id="login" class="spotify-link hidden" href="/login">Connect Spotify</a>
+      </aside>
+    </main>
+    <script type="module" src="/scripts/led.js"></script>
+  </body>
+</html>

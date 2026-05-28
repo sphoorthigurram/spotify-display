@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spotify Display - Monitor</title>
+    <link rel="stylesheet" href="/styles/app.css">
+  </head>
+  <body class="display-page">
+    <main class="monitor-display" id="display">
+      <div class="backdrop" id="backdrop"></div>
+      <section class="album-stage">
+        <img id="cover" class="album-cover" alt="">
+        <div class="track-meta">
+          <p id="state" class="state">Waiting for Spotify</p>
+          <h1 id="track">No track playing</h1>
+          <p id="artist"></p>
+          <div class="progress">
+            <span id="progress"></span>
+          </div>
+        </div>
+      </section>
+      <a id="login" class="floating-login hidden" href="/login">Connect Spotify</a>
+    </main>
+    <script type="module" src="/scripts/monitor.js"></script>
+  </body>
+</html>

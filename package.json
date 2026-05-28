@@ -1,0 +1,16 @@
+{
+  "name": "spotify-display",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Raspberry Pi Spotify album art display with monitor and LED modes.",
+  "scripts": {
+    "start": "node src/cli.js",
+    "server": "node src/server.js",
+    "docs": "node src/docs-server.js",
+    "check": "node --check src/cli.js && node --check src/server.js && node --check src/spotify.js && node --check src/docs-server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
